@@ -6,6 +6,6 @@ It uses Vue Router 4, and we are attempting to make nearly all actions make chan
 
 App.vue contains a template that holds the TopicPanel.vue and MapPanel.vue.
 
-It uses Pinia for creating multiple stores.
+It uses [Pinia](https://pinia.vuejs.org/) for creating multiple [stores](https://github.com/ajrothwell/vue3-atlas2/wiki/Stores).
 
 
