@@ -14,7 +14,18 @@ The stores are:
 
 ### AddressStore.js
 
+AddressStore.js contains an empty AddressData object in the state, and a fillAddressData() function in the actions.
+
+fillAddressData() is ONLY called by getAddressAndPutInStore() of '@/router/index.js'.
+
 ### ParcelsStore.js
+
+ParcelsStore.js contains empty 'pwd' and 'dor' objects in the state, and 'fillPwdParcelData()' and 'fillDorParcelData()' in the actions.  They are ONLY called within '@/router/index.js' inside 'dataFetch()'.
+
+It also contains 'fillParcelDataByLngLat(lng, lat, parcelLayer)' in the actions.  This function is called in 3 places:
+1. within the 'fillPwdParcelData()' function above, if the AIS data does not contain a 'pwd_parcel_id'.
+2. within the 'fillDorParcelData()' function above, if the AIS data does not contain a 'dor_parcel_id'.
+3. within '@/router/index.js', inside 'getParcelAndPutInStore()'
 
 ### Topic Store Files
 
