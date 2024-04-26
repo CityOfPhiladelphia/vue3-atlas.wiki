@@ -13,10 +13,12 @@ There are 3 ways to change the route:
 2. Click on the map where there is a PWD or DOR parcel (in '@/components/Map.vue')
 3. Change the topic (in '@/components/Topic.vue')
 
-Because the logic is the same for setting a route in for all 3 places, there is a composable called '@/composables/UseRouting.js' which contains this logic
+Because the logic is the same for setting a route in for all 3 components, there is a composable called '@/composables/UseRouting.js' which contains the function routeApp(), which contains that logic.
 
-Many of the main functions that contain important app logic are in '@/router/index.js', including:
-1. getAddressAndPutInStore
-2. getParcelAndPutInStore
-3. dataFetch
-4. topicDataFetch
+Note, in Map.vue and AddressSearchControl.vue, it first routes to a '/search' route using 'router.replace()'', which does not add the '/search' route to the history stack, so the Back and Forward buttons. Then within '@/router/index.js', the '/search' route callback then calls routeApp() from '@/composables/UseRouting.js'.
+
+Because many of the main functions that contain important app logic are called in route callback functions, these functions are stored in '@/router/index.js':
+1. getAddressAndPutInStore()
+2. getParcelAndPutInStore()
+3. dataFetch()
+4. topicDataFetch()
