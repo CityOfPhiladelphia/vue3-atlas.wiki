@@ -1,0 +1,1 @@
+The config file contains data that the app needs that will never change.
