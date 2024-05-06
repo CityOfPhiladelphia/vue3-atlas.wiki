@@ -17,6 +17,8 @@ Sections of the file:
 * if a cyclomedia recording circle is clicked, set its coordinates in the MapStore
 * if a nearby circle marker is clicked or hovered on, set its id in the MainStore as the hoveredStateId
 * if the map is clicked (not on the layers above), if in draw mode, a polygon is drawn, otherwise, the lngLat is pushed to the app route
+* mapbox-gl-draw is initialized
+* map is added as Mapstore.map
 * watch AddressStore.addressData for moving map center and setting zoom
 * watch address pwd coordinates for moving address marker
 * watch dor parcel coordinates for moving dor parcel
