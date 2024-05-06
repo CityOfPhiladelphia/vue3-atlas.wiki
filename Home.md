@@ -2,7 +2,7 @@ This project is a remake of atlas.phila.gov using [Vue 3](https://vuejs.org/guid
 
 ### Demo
 
-A demo of the app can be seen at [https://ajrothwell.github.io/vue3-atlas2/#/](https://ajrothwell.github.io/vue3-atlas2/#/).
+A demo of the app can be seen at [https://d1dycpzd1ntl2z.cloudfront.net/](https://d1dycpzd1ntl2z.cloudfront.net/).
 
 ### Vue Router
 
