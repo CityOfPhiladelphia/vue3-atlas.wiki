@@ -2,9 +2,9 @@ The app uses [Vue Router 4](https://router.vuejs.org/).
 
 The route patterns are the same as the original Atlas: after the main url, there is a '/{{address}}/', and then possibly a '/{{topic}}/'.
 
-For example: [https://ajrothwell.github.io/vue3-atlas2/#/1234%20MARKET%20ST/Property](https://ajrothwell.github.io/vue3-atlas2/#/1234%20MARKET%20ST/Property).
+For example: [https://d1dycpzd1ntl2z.cloudfront.net/1234%20MARKET%20ST/Property](https://d1dycpzd1ntl2z.cloudfront.net/1234%20MARKET%20ST/Property).
 
-There is ONLY 1 change from how the original Atlas routed: while in the Nearby Activity topic, the selected activity is added to the route.  For example: [https://ajrothwell.github.io/vue3-atlas2/#/1234%20MARKET%20ST/Nearby%20Activity/nearby311](https://ajrothwell.github.io/vue3-atlas2/#/1234%20MARKET%20ST/Nearby%20Activity/nearby311).  This was requested for the original Atlas, but was impossible to implement.
+There is ONLY 1 change from how the original Atlas routed: while in the Nearby Activity topic, the selected activity is added to the route.  For example: [https://d1dycpzd1ntl2z.cloudfront.net/1234%20MARKET%20ST/Nearby%20Activity/nearby311](https://d1dycpzd1ntl2z.cloudfront.net/1234%20MARKET%20ST/Nearby%20Activity/nearby311).  This was requested for the original Atlas, but was impossible to implement.
 
 We are attempting to make nearly all actions make changes to the route, and then all changes to the app follow the route change (except for changes such as showing imagery or opening cyclomedia, which are not reflected in the route).
 

@@ -6,18 +6,18 @@ A demo of the app can be seen at [https://d1dycpzd1ntl2z.cloudfront.net/](https:
 
 ### Vue Router
 
-It uses [Vue Router 4](https://router.vuejs.org/), and as noted on the [Router](https://github.com/ajrothwell/vue3-atlas2/wiki/Router) page, we are attempting to make nearly all actions make changes to the route, and then all changes to the app follow the route change (except for changes such as showing imagery or opening cyclomedia, which are not reflected in the route).
+It uses [Vue Router 4](https://router.vuejs.org/), and as noted on the [Router](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Router) page, we are attempting to make nearly all actions make changes to the route, and then all changes to the app follow the route change (except for changes such as showing imagery or opening cyclomedia, which are not reflected in the route).
 
 ### Pinia
 
-It uses [Pinia](https://pinia.vuejs.org/) for creating multiple [Stores](https://github.com/ajrothwell/vue3-atlas2/wiki/Stores).
+It uses [Pinia](https://pinia.vuejs.org/) for creating multiple [Stores](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Stores).
 
 ### config
 
-There is a [config](https://github.com/ajrothwell/vue3-atlas2/wiki/Config) file which is imported as $config whenever needed, for data that the app needs that will never change
+There is a [config](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Config) file which is imported as $config whenever needed, for data that the app needs that will never change
 
 ### App Structure
 
-Here is the page for the [App Structure](https://github.com/ajrothwell/vue3-atlas2/wiki/AppStructure)
+Here is the page for the [App Structure](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/AppStructure)
 
 
