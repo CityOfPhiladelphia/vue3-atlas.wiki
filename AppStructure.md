@@ -9,3 +9,5 @@ The Topic Panel contains the same set of topics as the original Atlas, however e
 ### Map Panel
 
 Inside the MapPanel.vue template, there is just the '@/components/Map.vue'
+
+The [Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/AppStructure) component holds much of the code.
