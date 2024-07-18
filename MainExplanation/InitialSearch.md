@@ -1,3 +1,5 @@
+* previous - [Main Explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/MainExplanation)
+
 There are 2 ways to search an address in atlas.phila.gov:
 
 1. using the address search bar over the map
