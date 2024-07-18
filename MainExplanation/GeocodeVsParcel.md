@@ -7,7 +7,7 @@ Geocoding means getting information about an address by running a process that a
 1. a single [longitude, latitude] geometry point
 2. an extensive set of info from all city departments.
 
-You can't search AIS using a [lng lat] location, because it only knows a single [lng, lat] for any address.  The data returned includes PWD parcel id and DOR parcel ids, if AIS knows that the address corresponds with parcels from each dataset.
+You can't search AIS using a [lng, lat] location, because it only knows a single [lng, lat] for any address.  The data returned includes PWD parcel id and DOR parcel ids, if AIS knows that the address corresponds with parcels from each dataset.
 
 #### Parcel layers (PWD, DOR)
 
