@@ -6,5 +6,5 @@ The information in the Deeds topic and in the Zoning topic is information that i
 
 This is a basic explanation of the flow logic that exists in the router/index.js functions.
 
-*[Initial Search](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/InitialSearch)
-*[Second Search - datafetch()](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/SecondSearch-datafetch)
+* [Initial Search](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/InitialSearch)
+* [Second Search - datafetch()](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/SecondSearch-datafetch)
