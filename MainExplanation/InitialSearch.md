@@ -19,5 +19,5 @@ The same thing is true in the opposite way:
 
 If the DOR basemap is showing, and there is a DOR parcel (or multiple DOR parcels) at the clicked [lng, lat], it will store those DOR parcels' info as ParcelsStore.dor. Then, if a PWD parcel is found at that [lng, lat], it will store that parcel info as ParcelsStore.pwd.  If there is NO DOR parcel, however, it won't even check for a PWD parcel, it will consider the click is like clicking in the street, and nothing will happen.
 
-[Second Search - datafetch()](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/SecondSearch-datafetch)
+* next - [Second Search - datafetch()](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/SecondSearch-datafetch)
 
