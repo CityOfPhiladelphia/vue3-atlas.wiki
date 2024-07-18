@@ -13,6 +13,8 @@ You can't search AIS using a [lng lat] location, because it only knows a single 
 
 The parcel layers (PWD and DOR) are sets of polygons (built from many [lng, lat] points) showing the exact locations of every building in the city.  There is a small amount of data about the parcel in each of these polygon features, including an id and an address string.  You can do a spatial query of the polygon layers using a [lng, lat], because a [lng, lat] point can fall within a parcel polygon.  You can't reliably search the parcels by address, because you would need an exact match.
 
-NOTE - there ARE some parcels in the PWD and DOR parcel datasets that are NOT associated with any address in AIS.  They are usually old "inactive" parcels.  There are people (real estate researchers) that need to be able to research parcel info that includes parcels not associated with any AIS addresses, and providing this kind of difficult esoteric data is one of the goals of atlas.phila.gov.
+#### Note
+
+There ARE some parcels in the PWD and DOR parcel datasets that are NOT associated with any address in AIS.  They are usually old "inactive" parcels.  There are people (real estate researchers) that need to be able to research parcel info that includes parcels not associated with any AIS addresses, and providing this kind of difficult esoteric data is one of the goals of atlas.phila.gov.
 
 * next - [Initial Search](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/InitialSearch)
