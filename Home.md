@@ -4,9 +4,13 @@ This project is a remake of atlas.phila.gov using [Vue 3](https://vuejs.org/guid
 
 A demo of the app can be seen at [https://d1dycpzd1ntl2z.cloudfront.net/](https://d1dycpzd1ntl2z.cloudfront.net/).
 
+### Main Explanation
+
+The [main explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/MainExplanation) of atlas.phila.gov
+
 ### Vue Router
 
-It uses [Vue Router 4](https://router.vuejs.org/), and as noted on the [Router](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Router) page, we are attempting to make nearly all actions make changes to the route, and then all changes to the app follow the route change (except for changes such as showing imagery or opening cyclomedia, which are not reflected in the route).
+It uses [Vue Router 4](https://router.vuejs.org/).  Most of the logic in the app is in "router/index.js."  As noted on the [Router](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Router) page, we are attempting to make nearly all actions make changes to the route, and then all changes to the app follow the route change (except for changes such as showing imagery or opening cyclomedia, which are not reflected in the route).
 
 ### Pinia
 

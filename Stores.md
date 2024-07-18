@@ -2,30 +2,35 @@ We use [Pinia](https://pinia.vuejs.org/) for the stores.
 
 The stores are:
 
-* AddressStore.js - holds the AIS data that does not include units that corresponds to the address search or map click
+* 311Store.js - 
 * CondosStore.js - holds AIS data that does include units
 * DorStore.js - holds all the data for the Deeds topic
+* GeocodeStore.js - holds the AIS data that does not include units that corresponds to the address search or map click
 * LiStore.js - holds all the data for the L&I topic
 * MainStore.js - holds variables used for data collection that are not suitable for other stores
 * MapStore.js - holds the maplibre-gl map object and other map variables
 * NearbyActivityStore.js - holds all the data for the Nearby Activity topic
 * OpaStore.js - holds all the data for the Property topic
 * ParcelsStore.js - holds the PWD and DOR parcels that correspond to the address search or map click
+* StormwaterStore.js - 
+* VotingStore.js - 
+* ZoningStore.js - 
 
-### AddressStore.js
+### GeocodeStore.js
 
-AddressStore.js contains an empty AddressData object in the state, and a fillAddressData() function in the actions.
+GeocodeStore.js contains an empty AisData object in the state, and a fillAisData() function in the actions.
 
-fillAddressData() is ONLY called by getAddressAndPutInStore() of '@/router/index.js'.
+fillAisData() is ONLY called by getGeocodeAndPutInStore() of '@/router/index.js'.
 
 ### ParcelsStore.js
 
 ParcelsStore.js contains empty 'pwd' and 'dor' objects in the state, and 'fillPwdParcelData()' and 'fillDorParcelData()' in the actions.  They are ONLY called within '@/router/index.js' inside 'dataFetch()'.
 
-It also contains 'fillParcelDataByLngLat(lng, lat, parcelLayer)' in the actions.  This function is called in 3 places:
+It also contains 'checkParcelDataByLngLat(lng, lat, parcelLayer)' in the actions.  This function is called:
 1. within the 'fillPwdParcelData()' function above, if the AIS data does not contain a 'pwd_parcel_id'.
 2. within the 'fillDorParcelData()' function above, if the AIS data does not contain a 'dor_parcel_id'.
 3. within '@/router/index.js', inside 'getParcelAndPutInStore()'
+4. within '@/router/index.js', inside 'dataFetch()'
 
 ### Topic Store Files
 
