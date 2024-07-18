@@ -3,8 +3,6 @@ There are 2 ways to search an address in atlas.phila.gov:
 1. using the address search bar over the map
 2. clicking on a parcel on the map
 
-### The initial search
-
 #### Using the address search bar
 
 The app attempts to geocode the search input using the city's Address Info Service (AIS), by running the GeocodeStore's fillAisData(), and stores the result as GeocodeStore.aisData
@@ -20,4 +18,6 @@ If the PWD basemap is showing, and there is a PWD parcel at the clicked [lng, la
 The same thing is true in the opposite way:
 
 If the DOR basemap is showing, and there is a DOR parcel (or multiple DOR parcels) at the clicked [lng, lat], it will store those DOR parcels' info as ParcelsStore.dor. Then, if a PWD parcel is found at that [lng, lat], it will store that parcel info as ParcelsStore.pwd.  If there is NO DOR parcel, however, it won't even check for a PWD parcel, it will consider the click is like clicking in the street, and nothing will happen.
+
+[Second Search - datafetch()](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/SecondSearch-datafetch)
 

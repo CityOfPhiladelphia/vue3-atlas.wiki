@@ -1,0 +1,13 @@
+[Initial Search](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/InitialSearch)
+
+After the initial search, the app will either have data in 1 of the following:
+
+1. GeocodeStore.aisData (if the address search bar was used)
+2. ParcelsStore.pwd and/or ParcelsStore.dor (if the map was clicked)
+
+It now has to get the OTHER data.  If it has a geocode, it needs the parcels.  If it has the parcels, it needs a geocode.
+
+This is complicated by 2 main things:
+1. All of the parcel issues discussed in [Initial Search](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/InitialSearch) - there may not be a PWD parcel or any DOR parcels that correspond to the geocoded address.
+2. There may be condos at the geocoded address or at the parcels found.
+
