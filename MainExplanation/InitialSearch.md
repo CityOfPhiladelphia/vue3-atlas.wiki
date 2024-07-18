@@ -1,4 +1,4 @@
-* previous - [Main Explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/MainExplanation)
+* previous - [Geocode vs Parcel Data](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/GeocodeVsParcel)
 
 There are 2 ways to search an address in atlas.phila.gov:
 
