@@ -5,6 +5,8 @@ There are 2 ways to search an address in atlas.phila.gov:
 1. using the address search bar over the map (geocoding)
 2. clicking on a parcel on the map
 
+<img src=https://vue3-app-images.s3.amazonaws.com/vue3-atlas/GeocodeVsClick.drawio.png alt="initial-search" width="650"/>
+
 #### Using the address search bar
 
 The app attempts to geocode the search input using the city's Address Info Service (AIS), by running the GeocodeStore's fillAisData() function, and stores the result as GeocodeStore.aisData
