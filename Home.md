@@ -1,5 +1,7 @@
 This project is a remake of atlas.phila.gov using [Vue 3](https://vuejs.org/guide/introduction.html).  Most of the vue files are written using the Vue3 Composition API.
 
+![](https://vue3-app-images.s3.amazonaws.com/vue3-atlas/atlas_intro.png)
+
 ### Demo
 
 A demo of the app can be seen at [https://d1dycpzd1ntl2z.cloudfront.net/](https://d1dycpzd1ntl2z.cloudfront.net/).
