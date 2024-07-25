@@ -8,12 +8,18 @@ The data for the following topics is tied to the address' PWD parcel, and the de
 * Nearby Activity
 
 <img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/PWD_parcel.png" alt="initial-search" width="750"/>
+<br>
+
+Since there is only ever 1 PWD parcel for a search, the parcel is not outlined, and just a marker is used.
 
 The data for the following topics is tied to the address' DOR parcel, and the DOR basemap shows when these topics are open:
 * Deeds
 * Zoning
 
 <img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/DOR_parcel.png" alt="initial-search" width="750"/>
+<br>
+
+Since there are potentially multiple DOR parcels, the parcel outline of the selected DOR parcel is shown in blue.
 
 This section is a basic explanation of the flow logic that exists in the router/index.js functions:
 
