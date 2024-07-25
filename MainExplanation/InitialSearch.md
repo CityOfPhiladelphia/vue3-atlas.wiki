@@ -5,7 +5,7 @@ There are 2 ways to search an address in atlas.phila.gov:
 1. using the address search bar over the map (geocoding)
 2. clicking on a parcel on the map
 
-<img src=https://vue3-app-images.s3.amazonaws.com/vue3-atlas/GeocodeVsClick.drawio.png alt="initial-search" width="750"/>
+<img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/GeocodeVsClick.drawio.png" alt="initial-search" width="750"/>
 
 #### Using the address search bar
 

@@ -2,13 +2,18 @@ The main thing that atlas.phila.gov handles that no other city app does, is find
 
 The data for the following topics is tied to the address' PWD parcel, and the default PWD basemap shows when these topics are open:
 * Property Assessments
+* Condominiums
 * Licenses & Inspections
 * Voting
 * Nearby Activity
 
+<img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/PWD_parcel.png" alt="initial-search" width="750"/>
+
 The data for the following topics is tied to the address' DOR parcel, and the DOR basemap shows when these topics are open:
 * Deeds
 * Zoning
+
+<img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/DOR_parcel.png" alt="initial-search" width="750"/>
 
 This section is a basic explanation of the flow logic that exists in the router/index.js functions:
 
