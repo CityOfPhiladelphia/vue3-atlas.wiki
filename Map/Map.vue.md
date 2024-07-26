@@ -1,4 +1,4 @@
-Map.vue holds a lot of code for making the map work.
+Map.vue holds a lot of code that HAS TO be there for making the map work.
 
 Some of it is general for the whole app, like making a marker show the searched address, or turning on imagery.
 
