@@ -20,7 +20,7 @@ It uses [Pinia](https://pinia.vuejs.org/) for creating multiple [Stores](https:/
 
 ### config
 
-There is a [config](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Config) file which is imported as $config whenever needed, for data that the app needs that will never change
+There is a [config](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config) file which is imported as $config whenever needed, for data structures that the app's map needs that will never change
 
 ### App Structure
 

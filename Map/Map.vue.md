@@ -7,7 +7,7 @@ Some of it is to make specific map functionality work for a specific topic, such
 Some of it is specific to making cyclomedia and pictometry work, and showing a camera icon and viewcone on the map to indicate where the cyclomedia imagery is taken from.
 
 Sections of the file:
-
+* [$config](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config)
 * [keep image sources as computed props so that the publicPath can be used, for pushing the app to different environments](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map-image-sources)
 * Map.vue onMounted
   * [create the maplibre map](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Create-the-maplibre-map)
