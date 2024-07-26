@@ -4,16 +4,20 @@ This project is a remake of the 2017 atlas.phila.gov using [Vue 3](https://vuejs
 
 ### Demo
 
-A demo of the app can be seen at [https://d1dycpzd1ntl2z.cloudfront.net/](https://d1dycpzd1ntl2z.cloudfront.net/).
+A demo of the app can be seen at [https://d1dycpzd1ntl2z.cloudfront.net/](https://d1dycpzd1ntl2z.cloudfront.net/)
 
 ### App Structure
 
-Here is the page for the [App Structure](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/App-Structure)
+The 2 panels (Topic and Map) of the [App Structure](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/App-Structure) are described here
 
 
 ### Main data-fetching explanation
 
-The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Main-data-fetching-explanation) of atlas.phila.gov
+The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Main-data-fetching-explanation), mostly done in router/index.js, of atlas.phila.gov
+
+### Map.vue
+
+[Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue) - the longest and most complicated file of the app - is described here
 
 ### config
 
