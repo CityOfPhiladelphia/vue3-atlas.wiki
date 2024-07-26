@@ -1,7 +1,12 @@
-the distance measure control is [added in the template with a ref](https://vuejs.org/guide/essentials/template-refs.html), so that functions within the component can be called from this file
+In Map.vue, the distance measure control is [added in the template with a ref](https://vuejs.org/guide/essentials/template-refs.html), so that functions within the component can be called from this file
 
     const distanceMeasureControlRef = ref(null)
     const drawCreate = (e) => {
       distanceMeasureControlRef.value.getDrawDistances(e);
     }
 
+This was required because trying to call DistanceMeasureControl.vue's getDrawDistances() function within the component was causing some kind of memory leak, and freezing up the entire app.
+
+It works to call it from Map.vue.
+
+This seemed to happen when the map object was stored in MapStore and then accessed within another component.  By calling these functions from Map.vue (where the map object is created) they are running with the original map object.
