@@ -8,6 +8,6 @@ For pagination of tables, the [basic vue-good-table-next pagination](https://bor
 
 So I copied the [pagination files of vue-good-table-next](https://github.com/borisflesch/vue-good-table-next/tree/master/src/components/pagination) into '@/components/pagination/' and gave the buttons titles so that they could be read by screen readers.
 
-There are also files used for styling in [the util folder](https://github.com/borisflesch/vue-good-table-next/tree/master/src/components/the-util-folder):
+There are also files used for styling in [the util folder](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/the-util-folder):
 * is-mac.js
 * is-mobile-device.js
