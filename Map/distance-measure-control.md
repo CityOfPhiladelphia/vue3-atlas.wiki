@@ -1,3 +1,7 @@
+The distance measure control uses [mapbox-gl-draw](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/mapbox-gl-draw).  It was designed for the original 2017 atlas.phila.gov, and was adapted to work with Vue3 for this remake. 
+
+<img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/distance_mearure_control.png" alt="distance-measure-control" width="450"/>
+
 In Map.vue, the distance measure control is [added in the template with a ref](https://vuejs.org/guide/essentials/template-refs.html), so that functions within the component can be called from this file
 
     const distanceMeasureControlRef = ref(null)
