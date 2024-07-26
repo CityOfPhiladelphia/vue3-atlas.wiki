@@ -1,4 +1,4 @@
-* previous - [Initial Search](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/InitialSearch)
+* previous - [Initial Search - Mapclick or Searchbar](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Initial-Search-Mapclick-or-Searchbar)
 
 After the initial search, the app will have data in only 1 of the following:
 
@@ -14,5 +14,5 @@ This is complicated by many things:
 
 dataFetch() is therefore a long, complicated function, with multiple if statements in order to cover every case in which it may be run.
 
-* next [Topic Data Fetch](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/TopicDataFetch)
+* next [Third Search - topicDataFetch()](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Third-Search-topicDataFetch())
 

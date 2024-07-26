@@ -1,4 +1,4 @@
-* previous - [Main Explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/MainExplanation)
+* previous - [Main Explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Main-Explanation)
 
 #### Geocoding (AIS)
 
@@ -17,4 +17,4 @@ The parcel layers (PWD and DOR) are sets of polygons (built from many [lng, lat]
 
 There ARE some parcels in the PWD and DOR parcel datasets that are NOT associated with any address in AIS.  They are usually old "inactive" parcels.  There are people (real estate researchers) that need to be able to research parcel info that includes parcels not associated with any AIS addresses, and providing this kind of difficult esoteric data is one of the goals of atlas.phila.gov.
 
-* next - [Initial Search](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/InitialSearch)
+* next - [Initial Search - Mapclick or Searchbar](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Initial-Search-Mapclick-or-Searchbar)

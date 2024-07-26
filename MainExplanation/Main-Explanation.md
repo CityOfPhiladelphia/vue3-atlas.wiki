@@ -23,7 +23,7 @@ This Main Explanation section is a basic explanation of the flow logic that exis
 
 The sections are as follows:
 
-* [Geocode vs Parcel Data](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/GeocodeVsParcel)
-* [Initial Search](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/InitialSearch)
+* [Geocode vs Parcel Data](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Geocode-vs-Parcel)
+* [Initial Search - Mapclick or Searchbar](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Initial-Search)
 * [Second Search - dataFetch()](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Second-Search-dataFetch())
-* [Topic Data Fetch](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/TopicDataFetch)
+* [Third Search - topicDataFetch()](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Third-Search-topicDataFetch())

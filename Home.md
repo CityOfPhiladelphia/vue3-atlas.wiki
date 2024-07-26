@@ -8,7 +8,7 @@ A demo of the app can be seen at [https://d1dycpzd1ntl2z.cloudfront.net/](https:
 
 ### Main Explanation
 
-The [main explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/MainExplanation) of atlas.phila.gov
+The [main explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Main-Explanation) of atlas.phila.gov
 
 ### Vue Router
 

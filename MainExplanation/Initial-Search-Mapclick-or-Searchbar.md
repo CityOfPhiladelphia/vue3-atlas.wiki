@@ -1,4 +1,4 @@
-* previous - [Geocode vs Parcel Data](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/GeocodeVsParcel)
+* previous - [Geocode vs Parcel Data](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Geocode-Vs-Parcel)
 
 There are 2 ways to search an address in atlas.phila.gov:
 
@@ -30,5 +30,5 @@ The address bar or map clicking described above temporarily routes the app to "/
 1. runs the geocode or parcel search described above
 2. IF an address is found by geocoding or using a parcel address, it ends by calling routeApp(), which pushes an address to the route.  Any time the route changes, the app calls the function datafetch(), which is the second search.
 
-* next - [Second Search - datafetch()](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/SecondSearch-dataFetch())
+* next - [Second Search - datafetch()](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Second-Search-dataFetch())
 
