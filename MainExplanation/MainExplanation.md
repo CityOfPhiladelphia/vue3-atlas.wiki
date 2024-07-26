@@ -19,7 +19,9 @@ The data for the following topics is tied to the address' DOR parcel, and the DO
 
 Since there are potentially multiple DOR parcels, the parcel outline of the selected DOR parcel is shown in blue.
 
-This section is a basic explanation of the flow logic that exists in the router/index.js functions:
+This Main Explanation section is a basic explanation of the flow logic that exists in the router/index.js functions.
+
+The sections are as follows:
 
 * [Geocode vs Parcel Data](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/GeocodeVsParcel)
 * [Initial Search](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/InitialSearch)
