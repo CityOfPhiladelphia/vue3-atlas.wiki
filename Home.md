@@ -23,6 +23,10 @@ The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-
 
 There is a [config](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config) file which is imported as $config whenever needed, for data structures that the app's map needs that will never change
 
+### style
+
+The app's [style](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/style) contains a few ideosyncracies that should be noted.
+
 ### Deployment
 
 The app [deploys](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/deployment) to both atlas.phila.gov and cityatlas.phila.gov

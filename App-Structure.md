@@ -4,9 +4,11 @@ App.vue contains a template that holds the TopicPanel.vue and MapPanel.vue.
 
 ### Topic Panel
 
-Inside the TopicPanel.vue template, the component '@/components/Topic.vue' is used for each topic.
+Inside the TopicPanel.vue template, the component '@/components/Topic.vue' is used to create the expandable bar for each topic.
 
-The Topic Panel contains the same set of topics as the original Atlas, however each is now a component, in '@/components/topics/'.
+The Topic Panel contains the same set of topics as the original Atlas.
+
+The content of each topic is an individual component, stored in '@/components/topics/', such as '@/components/topics/Property.vue'.
 
 ### Map Panel
 
