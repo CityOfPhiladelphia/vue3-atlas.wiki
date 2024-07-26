@@ -21,23 +21,28 @@ Sections of the file:
     * if the map is clicked (not on the layers above), if in draw mode, a polygon is drawn, otherwise, the lngLat is pushed to the app route
   * [mapbox-gl-draw is initialized](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/mapbox-gl-draw)
   * map is added as Mapstore.map
-* Watches
+* General geocode/parcel/topic watches
   * watch AddressStore.addressData for moving map center and setting zoom
   * watch address pwd coordinates for moving address marker
   * watch dor parcel coordinates for moving dor parcel
   * watch topic for changing map style
 * allow the imagery to be toggled on and off, and set to different images
-* Topic layers
+* Features specific to different topics
   * for Deeds topic, watch selectedRegmap for adding and changing regmap layer
-  * for zoning topic, change opacity of zoning layer
+  * Opacity changes
+    * for Deeds topic, change opacity of regmap layer
+    * for Zoning topic, change opacity of zoning layer
+    * for Stormwater topic, change opacity of stormwater layer
   * for L&I topic, watch selected building for changing building footprint color
+  * for Voting topic, watch voting division and polling place for changing map center and zoom
+  * for Nearby topic, watch the clicked row to fly to its coordinates and show a popup
   * for Nearby topic, watch the id of the circle marker that is hovered on to change the color of the circle
 * the distance measure control is added in the template with a ref, so that functions within the component can be called from this file
 * Cyclomedia
   * toggle cyclomedia on and off
   * an object class called CyclomediaRecordingsClient is used for adding the cyclomedia recordings circles to the map 
   * everything for adding, moving, and orienting the cyclomedia camera icon and viewcone
-* toggle pictometry on and off
+* toggle eagleview on and off
 
 
 
