@@ -1,6 +1,6 @@
 This project is a remake of the 2017 atlas.phila.gov using [Vue 3](https://vuejs.org/guide/introduction.html).  Most of the vue files are written using the Vue3 Composition API.
 
-<img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/atlas_intro.png" alt="atlas-intro" width="350"/>
+<img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/atlas_intro.png" alt="atlas-intro" width="450"/>
 
 ### Demo
 

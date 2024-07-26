@@ -37,7 +37,7 @@ Sections of the file:
   * for the Voting topic, watch voting division and polling place for changing map center and zoom
   * for the Nearby topic, watch the clicked row to fly to its coordinates and show a popup
   * for the Nearby topic, watch the id of the circle marker that is hovered on to change the color of the circle
-* the distance measure control is added in the template with a ref, so that functions within the component can be called from this file
+* [the distance measure control is added in the template with a ref, so that functions within the component can be called from this file](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/distance-measure-control)
 * Cyclomedia
   * toggle cyclomedia on and off
   * an object class called CyclomediaRecordingsClient is used for adding the cyclomedia recordings circles to the map 
