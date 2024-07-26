@@ -1,1 +1,0 @@
-* previous - [Second Search - datafetch()](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/SecondSearch-datafetch)

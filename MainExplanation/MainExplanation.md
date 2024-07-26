@@ -25,5 +25,5 @@ The sections are as follows:
 
 * [Geocode vs Parcel Data](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/GeocodeVsParcel)
 * [Initial Search](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/InitialSearch)
-* [Second Search - datafetch()](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/SecondSearch-datafetch)
-* [Topic Data Search](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/TopicDataSearch)
+* [Second Search - dataFetch()](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Second-Search-dataFetch())
+* [Topic Data Fetch](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/TopicDataFetch)
