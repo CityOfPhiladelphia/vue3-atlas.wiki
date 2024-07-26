@@ -33,11 +33,11 @@ The [basic map initiation code](https://maplibre.org/maplibre-gl-js/docs/API/cla
   
 ### Map sources
 
-A map source is a data source that a map uses.  It is usually "tiles" for a map background, and "geojson" with geometry type "Point" or "Polygon" for map features.
+A map [source](https://maplibre.org/maplibre-style-spec/sources/) is a data source that a map uses.  It is usually "tiles" for a map background, and "geojson" with geometry type "Point" or "Polygon" for map features.
 
 ### Map layers
 
-A map layer uses data from a map source, and describes how to style it on the map.
+A map [layer](https://maplibre.org/maplibre-style-spec/layers/) uses data from a map source, and describes how to style it on the map.
 
 
 

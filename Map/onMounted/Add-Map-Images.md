@@ -9,7 +9,20 @@ To be able to use each image on the map, you have to call both:
     const cameraImage = await map.loadImage(cameraSrc.value)
     map.addImage('camera-icon', cameraImage.data);
 
-After that, you can use the image in a [Map Source](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Create-the-maplibre-map#map-sources) and [Map Layer](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Create-the-maplibre-map#map-layers)
+After that, you can use the image with a [Map Source](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Create-the-maplibre-map#map-sources):
+
+    cyclomediaCamera: {
+      type: 'geojson',
+      data: {
+        type: 'Feature',
+        geometry: {
+          type: 'Point',
+          coordinates: [],
+        }
+      }
+    },
+
+ You put the image id (in this example, 'camera-icon') in a [Map Layer](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Create-the-maplibre-map#map-layers):
 
     {
       id: 'cyclomediaCamera',

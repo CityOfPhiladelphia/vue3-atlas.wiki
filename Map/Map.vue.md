@@ -13,11 +13,12 @@ Sections of the file:
   * [create the maplibre map](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Create-the-maplibre-map)
   * [add the address marker and camera icon sources](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Add-map-images)
   * add the unchanged maplibre controls
-  * whenever the map moves, check whether the cyclomedia recording circles are on and update them if so
-  * if the L&I topic is selected, and a building footrprint is clicked, set the selected building number in the LiStore
-  * if a cyclomedia recording circle is clicked, set its coordinates in the MapStore
-  * if a nearby circle marker is clicked or hovered on, set its id in the MainStore as the hoveredStateId
-  * if the map is clicked (not on the layers above), if in draw mode, a polygon is drawn, otherwise, the lngLat is pushed to the app route
+  * map.on event callbacks setup
+    * whenever the map moves, check whether the cyclomedia recording circles are on and update them if so
+    * if the L&I topic is selected, and a building footrprint is clicked, set the selected building number in the LiStore
+    * if a cyclomedia recording circle is clicked, set its coordinates in the MapStore
+    * if a nearby circle marker is clicked or hovered on, set its id in the MainStore as the hoveredStateId
+    * if the map is clicked (not on the layers above), if in draw mode, a polygon is drawn, otherwise, the lngLat is pushed to the app route
   * mapbox-gl-draw is initialized
   * map is added as Mapstore.map
 * watch AddressStore.addressData for moving map center and setting zoom
