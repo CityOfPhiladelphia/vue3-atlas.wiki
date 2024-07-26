@@ -1,5 +1,7 @@
 [back to Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue)
 
+### Creating the map
+
 Atlas uses [MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/) v4.x.x
 
 MapLibre is an open source project, forked from the last open source version of [Mapbox GL JS](https://docs.mapbox.com/mapbox-gl-js/guides/)
@@ -28,4 +30,14 @@ The [basic map initiation code](https://maplibre.org/maplibre-gl-js/docs/API/cla
         let canvas = document.querySelector(".maplibregl-canvas");
         canvas.setAttribute('tabindex', -1);
       })
+  
+### Map sources
+
+A map source is a data source that a map uses.  It is usually "tiles" for a map background, and "geojson" with geometry type "Point" or "Polygon" for map features.
+
+### Map layers
+
+A map layer uses data from a map source, and describes how to style it on the map.
+
+
 

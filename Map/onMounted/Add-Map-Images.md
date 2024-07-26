@@ -2,3 +2,27 @@
 
 Images sources should already have been established following [keep image sources as computed props so that the publicPath can used, for pushing the app to different environments](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map-Image-Sources)
 
+To be able to use each image on the map, you have to call both:
+* await map.loadImage()
+* map.addImage()
+
+    const cameraImage = await map.loadImage(cameraSrc.value)
+    map.addImage('camera-icon', cameraImage.data);
+
+After that, you can use the image in a [Map Source](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Create-the-maplibre-map#map-sources) and [Map Layer](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Create-the-maplibre-map#map-layers)
+
+    {
+      id: 'cyclomediaCamera',
+      source: 'cyclomediaCamera',
+      type: 'symbol',
+      layout: {
+        'icon-image': 'camera-icon',
+        'icon-anchor' : 'center',
+        'icon-size': 0.09,
+        'icon-rotate': 0,
+        'icon-rotation-alignment': 'map',
+        "icon-allow-overlap" : true,
+        "text-allow-overlap": true,
+      },
+    },
+
