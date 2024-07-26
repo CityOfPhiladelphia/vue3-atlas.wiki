@@ -1,3 +1,5 @@
+[back to Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue)
+
 The $config file contains long json and geojson objects used by MapLibre GL JS.
 
 These include:
