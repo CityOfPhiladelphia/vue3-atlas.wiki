@@ -15,11 +15,11 @@ Sections of the file:
   * add the unchanged maplibre controls
   * map.on event callbacks setup
     * whenever the map moves, check whether the cyclomedia recording circles are on and update them if so
-    * if the L&I topic is selected, and a building footrprint is clicked, set the selected building number in the LiStore
+    * if the L&I topic is selected, and a building footprint is clicked, set the selected building number in the LiStore
     * if a cyclomedia recording circle is clicked, set its coordinates in the MapStore
     * if a nearby circle marker is clicked or hovered on, set its id in the MainStore as the hoveredStateId
     * if the map is clicked (not on the layers above), if in draw mode, a polygon is drawn, otherwise, the lngLat is pushed to the app route
-  * mapbox-gl-draw is initialized
+  * [mapbox-gl-draw is initialized](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/mapbox-gl-draw)
   * map is added as Mapstore.map
 * Watches
   * watch AddressStore.addressData for moving map center and setting zoom
