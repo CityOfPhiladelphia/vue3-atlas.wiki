@@ -14,4 +14,4 @@ The content of each topic is an individual component, stored in '@/components/to
 
 Inside the MapPanel.vue template, there is just the '@/components/Map.vue'
 
-The [Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue) component holds much of the code.
+The [Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue) component, the most complicated part of the app, holds a lot of code for disparate functionality of the map.
