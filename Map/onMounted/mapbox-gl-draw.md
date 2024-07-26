@@ -5,6 +5,7 @@ We do not use the current version, however, and instead run it off 2 files in sr
 * maplibre-gl-draw.css
 
 These notes about this were initially in @phila/vue-mapping:
+
     import mapbox-gl-draw-min.js, cloned from https://gist.github.com/godismyjudge95/a4ea43263db53b90b05511c911cd0034
     this was recommended by a comment in https://github.com/mapbox/mapbox-gl-js/issues/9114
     the official mapbox-gl-draw was blocking map clicks
