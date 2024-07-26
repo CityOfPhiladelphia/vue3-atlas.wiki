@@ -1,3 +1,5 @@
+[back to Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue)
+
 [mapbox-gl-draw](https://github.com/mapbox/mapbox-gl-draw) is an old plugin for mapbox, which is still currently updated, and it continues to work with MapLibre GL JS 4.x.x.
 
 We do not use the current version, however, and instead run it off 2 files in src/assets/:
