@@ -8,9 +8,9 @@ Some of it is specific to making cyclomedia and pictometry work, and showing a c
 
 Sections of the file:
 
-* keep image sources as computed props so that the publicPath can used, for pushing the app to different environments
+* [keep image sources as computed props so that the publicPath can used, for pushing the app to different environments](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map/Map-Image-Sources)
 * create the maplibre map
-* add the address marker and camera icon sources
+* [add the address marker and camera icon sources](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map/Add-Map-Images)
 * add the unchanged maplibre controls
 * whenever the map moves, check whether the cyclomedia recording circles are on and update them if so
 * if the L&I topic is selected, and a building footrprint is clicked, set the selected building number in the LiStore
