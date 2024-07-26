@@ -23,6 +23,10 @@ The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-
 
 There is a [config](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config) file which is imported as $config whenever needed, for data structures that the app's map needs that will never change
 
+### Deployment
+
+The app [deploys](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/deployment) to both atlas.phila.gov and cityatlas.phila.gov
+
 ### Vue Router
 
 It uses [Vue Router 4](https://router.vuejs.org/).  Most of the logic in the app is in "router/index.js."  As noted on the [Router](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Router) page, we are attempting to make nearly all actions make changes to the route, and then all changes to the app follow the route change (except for changes such as showing imagery or opening cyclomedia, which are not reflected in the route).
