@@ -6,9 +6,18 @@ This project is a remake of the 2017 atlas.phila.gov using [Vue 3](https://vuejs
 
 A demo of the app can be seen at [https://d1dycpzd1ntl2z.cloudfront.net/](https://d1dycpzd1ntl2z.cloudfront.net/).
 
-### Main Explanation
+### App Structure
 
-The [main explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Main-Explanation) of atlas.phila.gov
+Here is the page for the [App Structure](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/App-Structure)
+
+
+### Main data-fetching explanation
+
+The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Main-data-fetching-explanation) of atlas.phila.gov
+
+### config
+
+There is a [config](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config) file which is imported as $config whenever needed, for data structures that the app's map needs that will never change
 
 ### Vue Router
 
@@ -18,12 +27,5 @@ It uses [Vue Router 4](https://router.vuejs.org/).  Most of the logic in the app
 
 It uses [Pinia](https://pinia.vuejs.org/) for creating multiple [Stores](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Stores).
 
-### config
-
-There is a [config](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config) file which is imported as $config whenever needed, for data structures that the app's map needs that will never change
-
-### App Structure
-
-Here is the page for the [App Structure](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/App-Structure)
 
 

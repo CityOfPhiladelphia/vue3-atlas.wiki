@@ -1,4 +1,4 @@
-* previous - [Main Explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Main-Explanation)
+* previous - [Main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Main-data-fetching-explanation)
 
 #### Geocoding (AIS)
 

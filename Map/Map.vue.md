@@ -28,15 +28,15 @@ Sections of the file:
   * watch topic for changing map style
 * allow the imagery to be toggled on and off, and set to different images
 * Features specific to different topics
-  * for Deeds topic, watch selectedRegmap for adding and changing regmap layer
+  * for the Deeds topic, watch selectedRegmap for adding and changing regmap layer
   * Opacity changes
-    * for Deeds topic, change opacity of regmap layer
-    * for Zoning topic, change opacity of zoning layer
-    * for Stormwater topic, change opacity of stormwater layer
-  * for L&I topic, watch selected building for changing building footprint color
-  * for Voting topic, watch voting division and polling place for changing map center and zoom
-  * for Nearby topic, watch the clicked row to fly to its coordinates and show a popup
-  * for Nearby topic, watch the id of the circle marker that is hovered on to change the color of the circle
+    * for the Deeds topic, change opacity of regmap layer
+    * for the Zoning topic, change opacity of zoning layer
+    * for the CityAtlas Stormwater topic, change opacity of stormwater layer
+  * for the L&I topic, watch selected building for changing building footprint color
+  * for the Voting topic, watch voting division and polling place for changing map center and zoom
+  * for the Nearby topic, watch the clicked row to fly to its coordinates and show a popup
+  * for the Nearby topic, watch the id of the circle marker that is hovered on to change the color of the circle
 * the distance measure control is added in the template with a ref, so that functions within the component can be called from this file
 * Cyclomedia
   * toggle cyclomedia on and off
