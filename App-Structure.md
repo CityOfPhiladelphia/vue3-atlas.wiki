@@ -1,5 +1,7 @@
 App.vue contains a template that holds the TopicPanel.vue and MapPanel.vue.
 
+<img src="<img src=https://vue3-app-images.s3.amazonaws.com/vue3-atlas/atlas_intro.png" alt="atlas-intro" width="350"/>" alt="atlas-intro" width="650"/>
+
 ### Topic Panel
 
 Inside the TopicPanel.vue template, the component '@/components/Topic.vue' is used for each topic.
