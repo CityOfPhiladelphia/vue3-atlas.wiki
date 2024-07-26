@@ -24,6 +24,6 @@ There is a [config](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Config
 
 ### App Structure
 
-Here is the page for the [App Structure](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/AppStructure)
+Here is the page for the [App Structure](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/App-Structure)
 
 
