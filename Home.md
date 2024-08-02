@@ -6,6 +6,10 @@ This project is a remake of the 2017 atlas.phila.gov using [Vue 3](https://vuejs
 
 A demo of the app can be seen at [https://d1dycpzd1ntl2z.cloudfront.net/](https://d1dycpzd1ntl2z.cloudfront.net/)
 
+### environmental variables
+
+Click here to see what is needed in [env.local](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Environmental-Variables)
+
 ### App Structure
 
 The 2 panels (Topic and Map) of the [App Structure](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/App-Structure) are described here
