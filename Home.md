@@ -31,6 +31,14 @@ The app's [style](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/style) c
 
 The app [deploys](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/deployment) to both atlas.phila.gov and cityatlas.phila.gov
 
+### Cyclomedia
+
+[Cyclomedia](https://www.cyclomedia.com/us) is the company that provides street view imagery.  An explanation of how we use their api is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/eagleview)
+
+### Eagleview (formerly Pictometry)
+
+[Eagleview](https://www.eagleview.com/) is the new name (formerly Pictometry) of the company that provides oblique aerial imagery.  An explanation of how we use their api is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/eagleview)
+
 ### Vue Router
 
 It uses [Vue Router 4](https://router.vuejs.org/).  Most of the logic in the app is in "router/index.js."  As noted on the [Router](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Router) page, we are attempting to make nearly all actions make changes to the route, and then all changes to the app follow the route change (except for changes such as showing imagery or opening cyclomedia, which are not reflected in the route).
