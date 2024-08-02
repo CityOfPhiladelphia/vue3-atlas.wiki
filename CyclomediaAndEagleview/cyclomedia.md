@@ -15,11 +15,20 @@ There are 4 main places in the code that setup the Cyclomedia functionality:
 
 As noted in the [documentation's "Getting started"](https://developer.cyclomedia.com/documentation/street-smart/js-api), you have to add 5 scripts to the project's index.html.
 
-We do the StreetSmartApi.init in CyclomediaPanel.vue's onMounted.  This initiation requires the environmental variables VITE_CYCLOMEDIA_USERNAME, VITE_CYCLOMEDIA_PASSWORD, and VITE_CYCLOMEDIA_API_KEY.
+We do the StreetSmartApi.init in CyclomediaPanel.vue's onMounted.  This initiation requires the environmental variables:
+
+    VITE_CYCLOMEDIA_USERNAME
+    VITE_CYCLOMEDIA_PASSWORD
+    VITE_CYCLOMEDIA_API_KEY
 
 ### Recordings client
 
-Putting the circles on the map which you can click to move the imagery to another location requires the file util/recordings-client.js.  This file is imported by Map.vue, which again requires the environmental variables VITE_CYCLOMEDIA_USERNAME and VITE_CYCLOMEDIA_PASSWORD.  After this initiation, Map.vue runs the function getRecordings() which does an axios.post to get the locations of recordings in the area currently showing of the map.
+Putting the circles on the map which you can click to move the imagery to another location requires the file util/recordings-client.js.  This file is imported by Map.vue, which again requires the environmental variables:
+
+    VITE_CYCLOMEDIA_USERNAME
+    VITE_CYCLOMEDIA_PASSWORD
+
+After this initiation, Map.vue runs the function getRecordings() which does an axios.post to get the locations of recordings in the area currently showing of the map.
 
 When the map is dragged and zoomed, the axios.post call happens again to refresh the circles on the map.
 
