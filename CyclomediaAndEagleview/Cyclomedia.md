@@ -11,11 +11,11 @@ A lot of the code we wrote is explained by the [Streetsmart JS API Documentation
 There are 4 main places in the code that setup the Cyclomedia functionality:
 <img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/Cyclomedia.drawio.png" alt="atlas-intro" width="650"/>
 
-### Initiation
+### Initialization
 
 As noted in the [documentation's "Getting started"](https://developer.cyclomedia.com/documentation/street-smart/js-api), you have to add 5 scripts to the project's index.html.
 
-We do the StreetSmartApi.init in CyclomediaPanel.vue's onMounted.  This initiation requires the environmental variables:
+We do the StreetSmartApi.init in CyclomediaPanel.vue's onMounted.  This initialization requires the environmental variables:
 
     VITE_CYCLOMEDIA_USERNAME
     VITE_CYCLOMEDIA_PASSWORD
