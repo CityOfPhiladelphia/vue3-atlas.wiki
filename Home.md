@@ -29,7 +29,7 @@ There is a [config](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$confi
 
 ### Style
 
-The app's [style](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/style) contains a few ideosyncracies that should be noted.
+The app's [style](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Style) contains a few ideosyncracies that should be noted.
 
 ### Deployment
 
@@ -37,11 +37,11 @@ The app [deploys](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/deployme
 
 ### Cyclomedia
 
-[Cyclomedia](https://www.cyclomedia.com/us) is the company that provides street view imagery.  An explanation of how we use their api is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/cyclomedia).
+[Cyclomedia](https://www.cyclomedia.com/us) is the company that provides street view imagery.  An explanation of how we use their api is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Cyclomedia).
 
 ### Eagleview (formerly Pictometry)
 
-[Eagleview](https://www.eagleview.com/) is the new name (formerly Pictometry) of the company that provides oblique aerial imagery.  An explanation of how we use their api is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/eagleview).
+[Eagleview](https://www.eagleview.com/) is the new name (formerly Pictometry) of the company that provides oblique aerial imagery.  An explanation of how we use their api is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Eagleview).
 
 ### Vue Router
 
