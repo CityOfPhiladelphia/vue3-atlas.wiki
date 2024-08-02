@@ -6,4 +6,4 @@ Jason Sealy - jsealy@cyclomedia.com
 Ben Levine - BLevine@cyclomedia.com
 
 There are 4 main places in the code that setup the Cyclomedia functionality:
-<img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/Cyclomedia.drawio.png" alt="atlas-intro" width="450"/>
+<img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/Cyclomedia.drawio.png" alt="atlas-intro" width="650"/>
