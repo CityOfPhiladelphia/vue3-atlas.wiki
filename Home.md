@@ -23,11 +23,11 @@ The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-
 
 [Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue) - the longest and most complicated file of the app - is described here
 
-### config
+### Config
 
 There is a [config](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config) file which is imported as $config whenever needed, for data structures that the app's map needs that will never change
 
-### style
+### Style
 
 The app's [style](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/style) contains a few ideosyncracies that should be noted.
 

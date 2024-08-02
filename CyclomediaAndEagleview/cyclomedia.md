@@ -1,9 +1,9 @@
 [Cyclomedia](https://www.cyclomedia.com/us) is the company that provides street view imagery.
 
 Contacts we have with them:
-Monica Balestreri - MBalestreri@cyclomedia.com
-Jason Sealy - jsealy@cyclomedia.com
-Ben Levine - BLevine@cyclomedia.com
+    Monica Balestreri - MBalestreri@cyclomedia.com
+    Jason Sealy - jsealy@cyclomedia.com
+    Ben Levine - BLevine@cyclomedia.com
 
 A lot of the code we wrote is explained by the [Streetsmart JS API Documentation](https://developer.cyclomedia.com/documentation/street-smart/js-api).
 
