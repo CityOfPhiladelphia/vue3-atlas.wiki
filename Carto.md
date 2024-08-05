@@ -15,7 +15,7 @@ Accessing data through the Carto API requires making an axios call or fetch with
 
       const response = await fetch(url);
 
-Carto can handle spatial queries as well.  For instance:
+Carto can handle spatial queries as well, if the dataset you are querying has a spatial field like "the_geom".  For instance, what if you want to find all of the features in a dataset that are less than 500 feet away from your current location.  In this example, you would be the "feature" which has "geometry.coordinates" that equal your location.  The where clause is a distance query ("ST_Distance"), comparing the dataset features and your coordinates:
 
     const table = options.table;
     const distances = options.distances || 250;
