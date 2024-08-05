@@ -31,4 +31,4 @@ Carto can handle spatial queries as well.  For instance:
 
     const response = await axios.get('https://phl.carto.com/api/v2/sql?', { params })
 
-There is a lot to learn about how the functions above ST_X, ST_Y, and ST_Distance work.  [The Carto Documentation](https://docs.carto.com/carto-user-manual/workflows/components/spatial-accessors) and googling "spatial sql" and finding [Carto blog posts like this](https://carto.com/blog/what-you-should-know-spatial-sql) are the best way to learn.
+There is a lot to learn about how the functions above ST_X, ST_Y, ST_Distance, ST_SetSRID, and ST_Point work.  [The Carto Documentation](https://docs.carto.com/carto-user-manual/workflows/components/spatial-accessors) and googling "spatial sql" and finding [Carto blog posts like this](https://carto.com/blog/what-you-should-know-spatial-sql) are the best way to learn.
