@@ -21,7 +21,7 @@ ArcGIS datasets can be queried just by the data, or by using spatial features an
 
 One of the issues that you trip up on a lot is that even if you do not need to include a WHERE clause, you still HAVE TO add one like "1=1", or the call will break.  You can use a dataset's service page for help writing a query.  Go to a service page such as
 
-    [https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/RTT_SUMMARY/FeatureServer/0](https://vue3-app-images.s3.amazonaws.com/vue3-atlas/arcgisOnline_query_01.png)
+[https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/RTT_SUMMARY/FeatureServer/0](https://vue3-app-images.s3.amazonaws.com/vue3-atlas/arcgisOnline_query_01.png)
 
 <img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/arcgisOnline_query_01.png" alt="atlas-intro" width="650"/>
 
