@@ -23,6 +23,10 @@ The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-
 
 [Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue) - the longest and most complicated file of the app - is described here
 
+### App Style
+
+The app's [style](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Style) contains a few ideosyncracies that should be noted.
+
 ### Map style and imagery - Maplibre GL JS the $config file
 
 There is a [config.js](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config) file which is imported as $config whenever needed, for json structure that the app's map needs for correct map styling.  The styling rules used are documented in the [Maplibre GL JS Style Specifications](https://maplibre.org/maplibre-gl-js/docs/style-spec/).
@@ -38,10 +42,6 @@ CityGeo did an experiment with using [GeoServer](https://geoserver.org/) for the
 ### Carto data sources
 
 Many of the data-sources used for filling out data in Atlas are data stored in [Carto](https://cityofphiladelphia.carto.com/login).  A description of how the City of Philadelphia uses Carto is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Carto)
-
-### App Style
-
-The app's [style](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Style) contains a few ideosyncracies that should be noted.
 
 ### Deployment
 
