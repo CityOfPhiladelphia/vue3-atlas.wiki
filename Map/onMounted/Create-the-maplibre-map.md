@@ -1,4 +1,4 @@
-[back to Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue)
+[back to Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue) or [back to Maplibre GL JS](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Maplibre-GL-JS)
 
 ### Creating the map
 
