@@ -1,4 +1,4 @@
-Fetching data from the ArcGIS Online API can be difficult because there are some formalities that are not obvious.
+Fetching data from the ArcGIS Online API can be difficult because there are some formalities that are not obvious about which parameters are required.  Here is a fairly simple example with 6 parameters:
 
     const url = `//services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/RTT_SUMMARY/FeatureServer/0/query`;
               

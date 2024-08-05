@@ -1,4 +1,4 @@
-Accessing data through the Carto API requires making an axios call or fetch using a sql-like query.  For example:
+Accessing data through the Carto API requires making an axios call or fetch with a "q" parameter that is a sql-like query.  The fairly simple non-spatial example below shows building that single "q" parameter out of a set of variables, and calling fetch using just a string including the url + query:
 
       let baseUrl = 'https://phl.carto.com/api/v2/sql?q=';
       const eclipse_location_id = feature.properties.eclipse_location_id.replace(/\|/g, "', '");
@@ -14,5 +14,21 @@ Accessing data through the Carto API requires making an axios call or fetch usin
       ORDER BY permittype`;
 
       const response = await fetch(url);
-  
 
+Carto can handle spatial queries as well.  For instance:
+
+    const table = options.table;
+    const distances = options.distances || 250;
+    const distQuery = "ST_Distance(the_geom::geography, ST_SetSRID(ST_Point("
+                    + feature.geometry.coordinates[0]
+                    + "," + feature.geometry.coordinates[1]
+                    + "),4326)::geography)";
+    const latQuery = "ST_Y(the_geom)";
+    const lngQuery = "ST_X(the_geom)";
+    let select = "*, " + distQuery + 'as distance,' + latQuery + 'as lat, ' + lngQuery + 'as lng';
+    let params = {};
+    params['q'] = "select " + select + " from " + table + " where " + distQuery + " < " + distances;
+
+    const response = await axios.get('https://phl.carto.com/api/v2/sql?', { params })
+
+There is a lot to learn about how the functions above ST_X, ST_Y, and ST_Distance work.  [The Carto Documentation](https://docs.carto.com/carto-user-manual/workflows/components/spatial-accessors) and googling "spatial sql" and finding [Carto blog posts like this](https://carto.com/blog/what-you-should-know-spatial-sql) are the best way to learn.
