@@ -1,4 +1,4 @@
-ArcGIS datasets can be queried just by the data, or by using spatial features and spatial queries.  The bad news is that the API system is NOT well documented, and not very intuitive; it can be difficult because there are some formalities that are not obvious about which parameters are required.  It usually takes a lot of frustrating trial-and-error to write an API call correctly.  Here is a fairly simple example with 6 parameters:
+ArcGIS datasets can be queried just by the data, or by using spatial features and spatial queries.  The bad news is that the API system is NOT well documented, and not very intuitive; it can be difficult because there are some formalities that are not obvious about which parameters are required.  It usually takes a lot of frustrating trial-and-error to write an API call correctly.  Here is a fairly simple non-spatial example with 6 parameters:
 
     const url = `//services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/RTT_SUMMARY/FeatureServer/0/query`;
               
@@ -19,4 +19,9 @@ ArcGIS datasets can be queried just by the data, or by using spatial features an
 
     const response = await axios(url, { params });
 
-One of the issues that you trip up on a lot is that even if you do not need to include a WHERE clause, you still HAVE TO add one like "1=1", or the call will break.
+One of the issues that you trip up on a lot is that even if you do not need to include a WHERE clause, you still HAVE TO add one like "1=1", or the call will break.  You can use a dataset's service page for help writing a query.  Go to a service page such as
+
+    [https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/RTT_SUMMARY/FeatureServer/0](https://vue3-app-images.s3.amazonaws.com/vue3-atlas/arcgisOnline_query_01.png)
+
+<img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/arcgisOnline_query_01.png" alt="atlas-intro" width="650"/>
+
