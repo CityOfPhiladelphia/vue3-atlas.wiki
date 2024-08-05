@@ -1,4 +1,4 @@
-Fetching data from the ArcGIS Online API can be difficult because there are some formalities that are not obvious about which parameters are required.  Here is a fairly simple example with 6 parameters:
+ArcGIS datasets can be queried just by the data, or by using spatial features and spatial queries.  The bad news is that the API system is NOT well documented, and not very intuitive; it can be difficult because there are some formalities that are not obvious about which parameters are required.  It usually takes a lot of frustrating trial-and-error to write an API call correctly.  Here is a fairly simple example with 6 parameters:
 
     const url = `//services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/RTT_SUMMARY/FeatureServer/0/query`;
               
@@ -19,4 +19,4 @@ Fetching data from the ArcGIS Online API can be difficult because there are some
 
     const response = await axios(url, { params });
 
-For instance, if you do not need to include a WHERE clause, you still HAVE TO add one like "1=1", or it will break.
+One of the issues that you trip up on a lot is that even if you do not need to include a WHERE clause, you still HAVE TO add one like "1=1", or the call will break.
