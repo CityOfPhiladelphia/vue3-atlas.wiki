@@ -6,7 +6,7 @@ This project is a remake of the 2017 atlas.phila.gov using [Vue 3](https://vuejs
 
 A demo of the app can be seen at [https://d1dycpzd1ntl2z.cloudfront.net/](https://d1dycpzd1ntl2z.cloudfront.net/)
 
-## Main App Info
+# Main App Info
 
 ### Environmental Variables
 
@@ -28,7 +28,7 @@ The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-
 
 Many of the data-sources used for filling out data in Atlas are data stored in [Carto](https://cityofphiladelphia.carto.com/login).  A description of how the City of Philadelphia uses Carto is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Carto).  Some data-sources use [ArcGIS Online data](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Data)
 
-## The Map
+# The Map
 
 ### Maplibre GL JS
 
@@ -50,7 +50,7 @@ Many of the imagery layers added to the Maplibre GL JS map are stored in [ArcGIS
 
 CityGeo did an experiment with using [GeoServer](https://geoserver.org/) for the Zoning map tiles, and it worked better than using [ArcGIS Online](https://www.arcgis.com/index.html), so some of the other tiled layers may be moved to GeoServer.  A description of the small code change is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/GeoServer).
 
-## Other Panels in the Map
+# Other Panels in the Map
 
 ### Cyclomedia
 
@@ -60,11 +60,11 @@ CityGeo did an experiment with using [GeoServer](https://geoserver.org/) for the
 
 [Eagleview](https://www.eagleview.com/) is the new name (formerly Pictometry) of the company that provides oblique aerial imagery.  An explanation of how we use their api is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Eagleview).
 
-## Deployment
+# Deployment
 
 The app [deploys](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/deployment) to both atlas.phila.gov and cityatlas.phila.gov.
 
-## Vue info
+# Vue info
 
 ### Vue Router
 
