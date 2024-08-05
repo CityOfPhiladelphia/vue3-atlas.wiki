@@ -23,9 +23,9 @@ The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-
 
 [Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue) - the longest and most complicated file of the app - is described here
 
-### Config
+### Map setup and imagery - Maplibre GL JS the $config file
 
-There is a [config](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config) file which is imported as $config whenever needed, for data structures that the app's map needs that will never change
+There is a [config.js](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config) file which is imported as $config whenever needed, for json structure that the app's map needs for correct map styling.  The styling rules used are documented in the [Maplibre GL JS Style Specifications](https://maplibre.org/maplibre-gl-js/docs/style-spec/).
 
 ### Style
 

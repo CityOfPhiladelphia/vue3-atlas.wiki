@@ -1,4 +1,4 @@
-[Eagleview](https://www.eagleview.com/) is the new name (formerly Pictometry) of the company that provides oblique aerial imagery.
+[Eagleview](https://www.eagleview.com/) is the new name (formerly Pictometry) of the company that provides oblique aerial imagery (imagery that is not straight down, you can see the sides of the buildings).
 
 Contacts we have with them:
 
