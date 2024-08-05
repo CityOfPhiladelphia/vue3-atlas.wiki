@@ -64,7 +64,7 @@ The only 2 that are absolutely REQUIRED are "Where" (you can put 1=1) and "Out F
 
 Then at the bottom, set the Format to JSON, and click Query (GET)
 
-<img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/arcgisOnline_query_03.png" alt="atlas-intro" width="650"/>
+<img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/arcgisOnline_query_06.png" alt="atlas-intro" width="650"/>
 
 This will open a new tab and the url in that tab will be the query that you created with the form, and the content will be the queried data:
 
