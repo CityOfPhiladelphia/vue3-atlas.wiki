@@ -24,9 +24,13 @@ The app's [style](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Style) c
 
 The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Main-data-fetching-explanation), mostly done in router/index.js, of atlas.phila.gov
 
+### Databridge
+
+All of the data that atlas shows is official City of Philadelphia data, maintained in the CityGeo database [Databridge](https://phila.city/display/citygeo/DataBridge).
+
 ### Carto and ArcGIS Online data sources
 
-Many of the data-sources used for filling out data in Atlas are data stored in [Carto](https://cityofphiladelphia.carto.com/login).  A description of how the City of Philadelphia uses Carto is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Carto).  Some data-sources use [ArcGIS Online data](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Data).
+While Databridge is the central source of truth, these datasets are also pushed to Carto((https://cityofphiladelphia.carto.com/login)) or [ArcGIS Online](https://www.arcgis.com/index.html), where they can be accessed through APIs.  The APIs for those 2 services are different.  A [description of the Carto API is here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Carto).  A description of the [ArcGIS Online API is here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Data).
 
 # The Map
 
