@@ -14,20 +14,23 @@ Click here to see what is needed in [env.local](https://github.com/CityOfPhilade
 
 The 2 panels (Topic and Map) of the [App Structure](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/App-Structure) are described here
 
+### App Style
+
+The app's [style](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Style) contains a few ideosyncracies that should be noted.
 
 ### Main data-fetching explanation
 
 The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Main-data-fetching-explanation), mostly done in router/index.js, of atlas.phila.gov
 
+### Maplibre GL JS
+
+The map is created using [Maplibre](https://maplibre.org/), specifically the [Maplibre GL JS API](https://maplibre.org/maplibre-gl-js/docs/).  A short description of how it works is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Maplibre-GL-JS). 
+
 ### Map.vue
 
-[Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue) - the longest and most complicated file of the app - is described here
+[Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue) - the longest and most complicated file of the app - is described here.
 
-### App Style
-
-The app's [style](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Style) contains a few ideosyncracies that should be noted.
-
-### Map style and imagery - Maplibre GL JS the $config file
+### Map style and imagery - $config file
 
 There is a [config.js](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config) file which is imported as $config whenever needed, for json structure that the app's map needs for correct map styling.  The styling rules used are documented in the [Maplibre GL JS Style Specifications](https://maplibre.org/maplibre-gl-js/docs/style-spec/).
 
