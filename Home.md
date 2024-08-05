@@ -6,6 +6,8 @@ This project is a remake of the 2017 atlas.phila.gov using [Vue 3](https://vuejs
 
 A demo of the app can be seen at [https://d1dycpzd1ntl2z.cloudfront.net/](https://d1dycpzd1ntl2z.cloudfront.net/)
 
+## Main App Info
+
 ### Environmental Variables
 
 Click here to see what is needed in [env.local](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Environmental-Variables)
@@ -22,6 +24,12 @@ The app's [style](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Style) c
 
 The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Main-data-fetching-explanation), mostly done in router/index.js, of atlas.phila.gov
 
+### Carto and ArcGIS Online data sources
+
+Many of the data-sources used for filling out data in Atlas are data stored in [Carto](https://cityofphiladelphia.carto.com/login).  A description of how the City of Philadelphia uses Carto is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Carto).  Some data-sources use [ArcGIS Online data](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Data)
+
+## The Map
+
 ### Maplibre GL JS
 
 The map is created using [Maplibre](https://maplibre.org/), specifically the [Maplibre GL JS API](https://maplibre.org/maplibre-gl-js/docs/).  A short description of how it works is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Maplibre-GL-JS). 
@@ -34,21 +42,15 @@ The map is created using [Maplibre](https://maplibre.org/), specifically the [Ma
 
 There is a [config.js](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config) file which is imported as $config whenever needed, for json structure that the app's map needs for correct map styling.  The styling rules used are documented in the [Maplibre GL JS Style Specifications](https://maplibre.org/maplibre-gl-js/docs/style-spec/).
 
-### ArcGIS Online Layers
+### ArcGIS Online Tiled Layers
 
-Many of the imagery layers added to the Maplibre GL JS map are stored in [ArcGIS Online](https://www.arcgis.com/index.html).  A description of how we made that work is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online).
+Many of the imagery layers added to the Maplibre GL JS map are stored in [ArcGIS Online](https://www.arcgis.com/index.html).  A description of how we made that work is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Tiles).
 
 ### GeoServer Layers
 
 CityGeo did an experiment with using [GeoServer](https://geoserver.org/) for the Zoning map tiles, and it worked better than using [ArcGIS Online](https://www.arcgis.com/index.html), so some of the other tiled layers may be moved to GeoServer.  A description of the small code change is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/GeoServer).
 
-### Carto data sources
-
-Many of the data-sources used for filling out data in Atlas are data stored in [Carto](https://cityofphiladelphia.carto.com/login).  A description of how the City of Philadelphia uses Carto is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Carto)
-
-### Deployment
-
-The app [deploys](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/deployment) to both atlas.phila.gov and cityatlas.phila.gov
+## Other Panels in the Map
 
 ### Cyclomedia
 
@@ -57,6 +59,12 @@ The app [deploys](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/deployme
 ### Eagleview (formerly Pictometry)
 
 [Eagleview](https://www.eagleview.com/) is the new name (formerly Pictometry) of the company that provides oblique aerial imagery.  An explanation of how we use their api is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Eagleview).
+
+## Deployment
+
+The app [deploys](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/deployment) to both atlas.phila.gov and cityatlas.phila.gov.
+
+## Vue info
 
 ### Vue Router
 
