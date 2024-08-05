@@ -44,7 +44,7 @@ One of the issues that you trip up on a lot is that even if you do not need to i
 
 ### Help with writing queries
 
-Knowing that you needed the string "esriSpatialRelWithin" in your query is really difficult.  The [ArcGIS REST APIs documentation](https://developers.arcgis.com/rest/) is hard to navigate, and even when you find the right page like the [Query (Feature Service) page](https://developers.arcgis.com/rest/services-reference/enterprise/query-feature-service/), it's hard to follow.  The trick is, you can use a dataset's service page for help writing a query.  Go to a service page such as
+Knowing that you needed the strings "spatialRel" and "esriSpatialRelWithin" in your query is really difficult.  The [ArcGIS REST APIs documentation](https://developers.arcgis.com/rest/) is hard to navigate, and even when you find the right page like the [Query (Feature Service) page](https://developers.arcgis.com/rest/services-reference/enterprise/query-feature-service/), it's hard to follow.  The trick is, you can use a dataset's service page for help writing a query.  Go to a service page such as
 
 [https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/RTT_SUMMARY/FeatureServer/0](https://vue3-app-images.s3.amazonaws.com/vue3-atlas/arcgisOnline_query_01.png)
 
@@ -56,7 +56,11 @@ It will take you to a form that looks like this:
 
 <img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/arcgisOnline_query_02.png" alt="atlas-intro" width="650"/>
 
-Fill out the fields on that form as you think you need to.  Many of them are dropdowns, helping you put in correct values.  The only 2 that are absolutely REQUIRED are "Where" (you can put 1=1) and "Out Fields" (you can put *).
+Fill out the fields on that form as you think you need to.  Many of them are dropdowns, helping you put in correct values.  Like for "Spatial Relationship" you can use a dropdown to select the word "Within".
+
+<img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/arcgisOnline_query_05.png" alt="atlas-intro" width="650"/>
+
+The only 2 that are absolutely REQUIRED are "Where" (you can put 1=1) and "Out Fields" (you can put *).
 
 Then at the bottom, set the Format to JSON, and click Query (GET)
 
@@ -66,7 +70,7 @@ This will open a new tab and the url in that tab will be the query that you crea
 
 <img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/arcgisOnline_query_04.png" alt="atlas-intro" width="650"/>
 
-Only the fields you filled out will have values in the query in the url, but the parameters will be there for every field on the form, with blank values if you did not fill them out.  So as you transfer this query into your js, you can leave out fields that weren't used.
+You can copy that url out and use it.  It will have filled out things like "...&spatialRel=esriSpatialRelWithin&..." since you chose "Within" from the dropdown.  Only the fields you filled out will have values in the query in the url, but the parameters will be there for every field on the form, with blank values if you did not fill them out.  So as you transfer this query into your js, you can leave out fields that weren't used.
 
 
 
