@@ -1,4 +1,4 @@
-Accessing data through the Carto API requires making an axios or fetch using a sql-like query.  For example:
+Accessing data through the Carto API requires making an axios call or fetch using a sql-like query.  For example:
 
       let baseUrl = 'https://phl.carto.com/api/v2/sql?q=';
       const eclipse_location_id = feature.properties.eclipse_location_id.replace(/\|/g, "', '");
