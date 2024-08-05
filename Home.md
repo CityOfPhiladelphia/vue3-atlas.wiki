@@ -30,7 +30,7 @@ All of the data that atlas shows is official City of Philadelphia data, maintain
 
 ### Carto and ArcGIS Online data sources
 
-While Databridge is the central source of truth, these datasets are also pushed to Carto((https://cityofphiladelphia.carto.com/login)) or [ArcGIS Online](https://www.arcgis.com/index.html), where they can be accessed through APIs.  The APIs for those 2 services are different.  A [description of the Carto API is here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Carto).  A description of the [ArcGIS Online API is here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Data).
+While Databridge is the central source of truth, these datasets are also pushed to [Carto](https://cityofphiladelphia.carto.com/login) or [ArcGIS Online](https://www.arcgis.com/index.html), where they can be accessed through APIs.  The APIs for those 2 services are different.  A [description of the Carto API is here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Carto).  A [description of the ArcGIS Online API is here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Data).
 
 # The Map
 
