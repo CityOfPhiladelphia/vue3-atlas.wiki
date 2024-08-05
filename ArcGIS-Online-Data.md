@@ -25,13 +25,26 @@ Here is a fairly simple non-spatial example with 6 parameters:
 
 ### Spatial queries
 
-You can also write spatial queries with ArcGIS Online, and the syntax is quite different from the way [Carto does it](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Carto).
+You can also write spatial queries with ArcGIS Online, and the syntax is quite different from the way [Carto does it](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Carto).  For instance, if you have a polygon dataset representing parcels (property areas), and you want to know which one you are inside of, you would use your geometry.coordinates and an "esriSpatialRelWithin" query:
+
+    let ESRILayer = parcelLayer === 'pwd' ? 'PWD_PARCELS' : 'DOR_Parcel';
+    let params = {
+      'where': '1=1',
+      'outSR': 4326,
+      'f': 'geojson',
+      'outFields': '*',
+      'returnGeometry': true,
+      'geometry': `{ "x": ${lng}, "y": ${lat}, "spatialReference":{ "wkid":4326 }}`,
+      'geometryType': 'esriGeometryPoint',
+      'spatialRel': 'esriSpatialRelWithin',
+    };
+    const response = await axios(`https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/${ESRILayer}/FeatureServer/0/query`, { params });
 
 One of the issues that you trip up on a lot is that even if you do not need to include a WHERE clause, you still HAVE TO add one like "1=1", or the call will break.
 
 ### Help with writing queries
 
-You can use a dataset's service page for help writing a query.  Go to a service page such as
+Knowing that you needed the string "esriSpatialRelWithin" in your query is really difficult.  The [ArcGIS REST APIs documentation](https://developers.arcgis.com/rest/) is hard to navigate, and even when you find the right page like the [Query (Feature Service) page](https://developers.arcgis.com/rest/services-reference/enterprise/query-feature-service/), it's hard to follow.  The trick is, you can use a dataset's service page for help writing a query.  Go to a service page such as
 
 [https://services.arcgis.com/fLeGjb7u4uXqeF9q/ArcGIS/rest/services/RTT_SUMMARY/FeatureServer/0](https://vue3-app-images.s3.amazonaws.com/vue3-atlas/arcgisOnline_query_01.png)
 

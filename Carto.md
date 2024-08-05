@@ -21,7 +21,7 @@ The fairly simple non-spatial example below shows building that single "q" param
 
 ### Spatial queries
 
-Carto can handle spatial queries as well, if the dataset you are querying has a spatial field like "the_geom".  The syntax is quite different from how [ArcGIS Online does it](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Data).
+Carto can handle spatial queries as well.  The syntax is quite different from how [ArcGIS Online does it](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Data).  The dataset you are querying has a spatial field like "the_geom":
 
 <img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/carto_the_geom.png" alt="atlas-intro" width="650"/>
 
