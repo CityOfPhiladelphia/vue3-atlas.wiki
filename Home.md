@@ -26,7 +26,7 @@ The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-
 
 ### Carto and ArcGIS Online data sources
 
-Many of the data-sources used for filling out data in Atlas are data stored in [Carto](https://cityofphiladelphia.carto.com/login).  A description of how the City of Philadelphia uses Carto is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Carto).  Some data-sources use [ArcGIS Online data](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Data)
+Many of the data-sources used for filling out data in Atlas are data stored in [Carto](https://cityofphiladelphia.carto.com/login).  A description of how the City of Philadelphia uses Carto is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Carto).  Some data-sources use [ArcGIS Online data](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Data).
 
 # The Map
 
