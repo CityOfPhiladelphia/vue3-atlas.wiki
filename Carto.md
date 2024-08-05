@@ -1,4 +1,8 @@
-Accessing data through the Carto API requires making an axios call or fetch with a "q" parameter that is a sql-like query.  The good news is, it is well-documented, and pretty intuitive to use.  The fairly simple non-spatial example below shows building that single "q" parameter out of a set of variables, and calling fetch using just a string including the url + query:
+Accessing data through the Carto API requires making an axios call or fetch with a "q" parameter that is a sql-like query.  The good news is, it is well-documented, and pretty intuitive to use.
+
+### Non-spatial queries
+
+The fairly simple non-spatial example below shows building that single "q" parameter out of a set of variables, and calling fetch using just a string including the url + query:
 
       let baseUrl = 'https://phl.carto.com/api/v2/sql?q=';
       const eclipse_location_id = feature.properties.eclipse_location_id.replace(/\|/g, "', '");
@@ -15,7 +19,9 @@ Accessing data through the Carto API requires making an axios call or fetch with
 
       const response = await fetch(url);
 
-Carto can handle spatial queries as well, if the dataset you are querying has a spatial field like "the_geom".
+### Spatial queries
+
+Carto can handle spatial queries as well, if the dataset you are querying has a spatial field like "the_geom".  The syntax is quite different from how [ArcGIS Online does it](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Data).
 
 <img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/carto_the_geom.png" alt="atlas-intro" width="650"/>
 
