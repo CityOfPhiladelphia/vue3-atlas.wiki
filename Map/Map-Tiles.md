@@ -6,7 +6,7 @@ Tile size (or zoom level) 10 fits all of philadelphia into a map.  We have Atlas
 
 After you search an address it centers on the address and zooms into 17.  At that zoom it would take 4 to the 17th power (17,179,869,184 or +17 billion) tiles to cover the earth.  Fortunately, when you make the map tiles for Philadelphia, it only makes the ones necessary to fill out the city.  But at zoom level 24, you're zoomed into closer than room level, and it still takes millions of tiles to cover all of Philadelphia.  Creating a set of tiles is a process that you have to let run for a little while.  I think all Tile Layers in the City of Philadelphia are only tiled up to zoom 22.  We set Atlas to max out at zoom 22 and not allow zooming in closer.
 
-When you go to a rest service for a set of tiles like [https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2023/MapServer](https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2023/MapServer) you can see that it tells you all of the zoom levels that have been tiled:
+When you go to a rest service for a set of tiles like [https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2023/MapServer](https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2023/MapServer){:target="_blank"} you can see that it tells you all of the zoom levels that have been tiled:
 
 <img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/map_tiles_rest_service_01.png" alt="map-tiles-rest-service-01" width="550"/>
 
