@@ -46,9 +46,13 @@ A quick explanation of [how map tiles work](https://github.com/CityOfPhiladelphi
 
 [Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue) - the longest and most complicated file of the app - is described here.
 
-### Map style and imagery - $config file
+### Map Styling in General
 
-There is a [config.js](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config) file which is imported as $config whenever needed, for json structure that the app's map needs for correct map styling.  The styling rules used are documented in the [Maplibre GL JS Style Specifications](https://maplibre.org/maplibre-gl-js/docs/style-spec/).
+A quick explanation of [how Maplibre styles work](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map-Styles), using the styling rules documented in the [Maplibre GL JS Style Specification](https://maplibre.org/maplibre-gl-js/docs/style-spec/).
+
+### Atlas Style and Imagery in the $config File
+
+There is a [config.js](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config) file which is imported as $config whenever needed, for containing the map styling described above.
 
 ### ArcGIS Online Tiled Layers
 

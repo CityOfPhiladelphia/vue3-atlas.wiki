@@ -17,6 +17,6 @@ This api is for the map function. You use this API to do things like:
 * use map events to do callbacks such as add popups or move the map around
 * watch the map's properties like zoom level, and then add or remove features based on the property.
 
-The map style is determined by the [map tiles used](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map-Tiles) and how they are added to [the project's $config](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config).
+The map style is determined by the [map tiles used](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map-Tiles) and how they are added to [the project's $config](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$config) which contains [Maplibre styles](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map-Styles).
 
 Here is how to [initialize a maplibre map](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Create-the-maplibre-map).
