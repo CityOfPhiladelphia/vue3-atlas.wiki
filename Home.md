@@ -8,31 +8,37 @@ A demo of the app can be seen at [https://d1dycpzd1ntl2z.cloudfront.net/](https:
 
 # Main App Info
 
-### Environmental Variables
+## Environmental Variables
 
 Click here to see what is needed in [env.local](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Environmental-Variables)
 
-### App Structure
+## App Structure
 
 The 2 panels (Topic and Map) of the [App Structure](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/App-Structure) are described here
 
-### App Style
+## App Style
 
 The app's [style](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Style) contains a few ideosyncracies that should be noted.
 
-### Main data-fetching explanation
+## Main data-fetching explanation
 
 The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Main-data-fetching-explanation), mostly done in router/index.js, of atlas.phila.gov
 
-### Databridge
+## Databridge
 
 All of the data that atlas shows is official City of Philadelphia data, maintained in the CityGeo database [Databridge](https://phila.city/display/citygeo/DataBridge).
 
-### Carto and ArcGIS Online data sources
+## Carto and ArcGIS Online data sources
 
 While Databridge is the central source of truth, these datasets are daily pushed to [Carto](https://cityofphiladelphia.carto.com/login) or [ArcGIS Online](https://www.arcgis.com/index.html), where they can be accessed through APIs.  The APIs for those 2 services are different.  A [description of the Carto API is here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Carto).  A [description of the ArcGIS Online API is here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Data).
 
 # The Map
+
+## Maplibre GL JS in General
+
+### Slippy maps in General
+
+A quick explanation of [how slippy maps work](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Slippy-Maps).
 
 ### Maplibre GL JS
 
@@ -41,6 +47,10 @@ The map is created using [Maplibre](https://maplibre.org/), specifically the [Ma
 ### Map Tiling in General
 
 A quick explanation of [how map tiles work](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map-Tiles).
+
+### Map Styling in General
+
+A quick explanation of [how Maplibre styles work](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map-Styles), using the styling rules documented in the [Maplibre GL JS Style Specification](https://maplibre.org/maplibre-gl-js/docs/style-spec/).
 
 ## Geometric Calculations
 
@@ -58,13 +68,11 @@ Another way to do some kind of geometry calculation in your js is to use an [Arc
 
 A simple explanation of [how we use proj4](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/proj4).
 
+## Examples from our map use
+
 ### Map.vue
 
 [Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue) - the longest and most complicated file of the app - is described here.
-
-### Map Styling in General
-
-A quick explanation of [how Maplibre styles work](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map-Styles), using the styling rules documented in the [Maplibre GL JS Style Specification](https://maplibre.org/maplibre-gl-js/docs/style-spec/).
 
 ### Atlas Style and Imagery in the $config File
 
@@ -80,11 +88,11 @@ CityGeo did an experiment with using [GeoServer](https://geoserver.org/) for the
 
 # Other Panels in the Map
 
-### Cyclomedia
+## Cyclomedia
 
 [Cyclomedia](https://www.cyclomedia.com/us) is the company that provides street view imagery.  An explanation of how we use their api is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Cyclomedia).
 
-### Eagleview (formerly Pictometry)
+## Eagleview (formerly Pictometry)
 
 [Eagleview](https://www.eagleview.com/) is the new name (formerly Pictometry) of the company that provides oblique aerial imagery.  An explanation of how we use their api is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Eagleview).
 
@@ -94,11 +102,11 @@ The app [deploys](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/deployme
 
 # Vue info
 
-### Vue Router
+## Vue Router
 
 It uses [Vue Router 4](https://router.vuejs.org/).  Most of the logic in the app is in "router/index.js."  As noted on the [Router](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Router) page, we are attempting to make nearly all actions make changes to the route, and then all changes to the app follow the route change (except for changes such as showing imagery or opening cyclomedia, which are not reflected in the route).
 
-### Pinia
+## Pinia
 
 It uses [Pinia](https://pinia.vuejs.org/) for creating multiple [Stores](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Stores).
 
