@@ -38,6 +38,10 @@ While Databridge is the central source of truth, these datasets are daily pushed
 
 The map is created using [Maplibre](https://maplibre.org/), specifically the [Maplibre GL JS API](https://maplibre.org/maplibre-gl-js/docs/).  A short description of how it works is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Maplibre-GL-JS). 
 
+### Map Tiling in General
+
+A quick explanation of [how map tiles work](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map-Tiles).
+
 ### Map.vue
 
 [Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue) - the longest and most complicated file of the app - is described here.
@@ -50,7 +54,7 @@ There is a [config.js](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/$co
 
 Many of the imagery layers added to the Maplibre GL JS map are stored in [ArcGIS Online](https://www.arcgis.com/index.html).  A description of how we made that work is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Tiles).
 
-### GeoServer Layers
+### GeoServer Tiled Layers
 
 CityGeo did an experiment with using [GeoServer](https://geoserver.org/) for the Zoning map tiles, and it worked better than using [ArcGIS Online](https://www.arcgis.com/index.html), so some of the other tiled layers may be moved to GeoServer.  A description of the small code change is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/GeoServer).
 
