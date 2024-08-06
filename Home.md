@@ -6,27 +6,27 @@ A demo of the app can be seen at [https://d1dycpzd1ntl2z.cloudfront.net/](https:
 
 # Main App Info
 
-## Environmental Variables
+### Environmental Variables
 
 Click here to see what is needed in [env.local](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Environmental-Variables)
 
-## App Structure
+### App Structure
 
 The 2 panels (Topic and Map) of the [App Structure](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/App-Structure) are described here
 
-## App Style
+### App Style
 
 The app's [style](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Style) contains a few ideosyncracies that should be noted.
 
-## Main data-fetching explanation
+### Main data-fetching explanation
 
 The [main data-fetching explanation](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Main-data-fetching-explanation), mostly done in router/index.js, of atlas.phila.gov
 
-## Databridge
+### Databridge
 
 All of the data that atlas shows is official City of Philadelphia data, maintained in the CityGeo database [Databridge](https://phila.city/display/citygeo/DataBridge).
 
-## Carto and ArcGIS Online data sources
+### Carto and ArcGIS Online data sources
 
 While Databridge is the central source of truth, these datasets are daily pushed to [Carto](https://cityofphiladelphia.carto.com/login) or [ArcGIS Online](https://www.arcgis.com/index.html), where they can be accessed through APIs.  The APIs for those 2 services are different.  A [description of the Carto API is here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Carto).  A [description of the ArcGIS Online API is here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-Data).
 
