@@ -42,6 +42,10 @@ The map is created using [Maplibre](https://maplibre.org/), specifically the [Ma
 
 A quick explanation of [how map tiles work](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map-Tiles).
 
+### Turf.js
+
+A simple way to do some kind of geometry calculation in your js is to use [Turf.js](https://turfjs.org/).  A quick explanation of [how we use Turf.js](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Turf.js).
+
 ### Map.vue
 
 [Map.vue](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Map.vue) - the longest and most complicated file of the app - is described here.
