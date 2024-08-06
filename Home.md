@@ -2,8 +2,6 @@ This project is a remake of the 2017 atlas.phila.gov using [Vue 3](https://vuejs
 
 <img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/atlas_intro.png" alt="atlas-intro" width="650"/>
 
-### Demo
-
 A demo of the app can be seen at [https://d1dycpzd1ntl2z.cloudfront.net/](https://d1dycpzd1ntl2z.cloudfront.net/)
 
 # Main App Info
@@ -88,11 +86,11 @@ CityGeo did an experiment with using [GeoServer](https://geoserver.org/) for the
 
 # Other Panels in the Map
 
-## Cyclomedia
+### Cyclomedia
 
 [Cyclomedia](https://www.cyclomedia.com/us) is the company that provides street view imagery.  An explanation of how we use their api is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Cyclomedia).
 
-## Eagleview (formerly Pictometry)
+### Eagleview (formerly Pictometry)
 
 [Eagleview](https://www.eagleview.com/) is the new name (formerly Pictometry) of the company that provides oblique aerial imagery.  An explanation of how we use their api is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Eagleview).
 
@@ -102,11 +100,11 @@ The app [deploys](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/deployme
 
 # Vue info
 
-## Vue Router
+### Vue Router
 
 It uses [Vue Router 4](https://router.vuejs.org/).  Most of the logic in the app is in "router/index.js."  As noted on the [Router](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Router) page, we are attempting to make nearly all actions make changes to the route, and then all changes to the app follow the route change (except for changes such as showing imagery or opening cyclomedia, which are not reflected in the route).
 
-## Pinia
+### Pinia
 
 It uses [Pinia](https://pinia.vuejs.org/) for creating multiple [Stores](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Stores).
 
