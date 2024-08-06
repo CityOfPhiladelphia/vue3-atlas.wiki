@@ -8,7 +8,7 @@ After you search an address it centers on the address and zooms into 17.  At tha
 
 When you go to a rest service for a set of tiles like [https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2023/MapServer](https://tiles.arcgis.com/tiles/fLeGjb7u4uXqeF9q/arcgis/rest/services/CityImagery_2023/MapServer) you can see that it tells you all of the zoom levels that have been tiled:
 
-<img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/map_tiles_01.png" alt="map-tiles-rest-service-01" width="350"/>
+<img src="https://vue3-app-images.s3.amazonaws.com/vue3-atlas/map_tiles_rest_service_01.png" alt="map-tiles-rest-service-01" width="550"/>
 
 In the 2 screenshots below, you can see that as the map was zoomed in past the next zoom level, the map component made network calls to get different, more zoomed in tiles of the exact same area it had already gotten tiles for:
 
