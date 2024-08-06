@@ -44,7 +44,7 @@ A quick explanation of [how map tiles work](https://github.com/CityOfPhiladelphi
 
 ## Geometric Calculations
 
-You can use [Turf.js](https://turfjs.org/) or an [ArcGIS Online GeometryServer](https://citygeo-geocoder-pub.databridge.phila.gov/arcgis/rest/services/Utilities/Geometry/GeometryServer)
+You can use [Turf.js](https://turfjs.org/) or an [ArcGIS Online GeometryServer](https://citygeo-geocoder-pub.databridge.phila.gov/arcgis/rest/services/Utilities/Geometry/GeometryServer) for basic geometry functions.  You can use the npm package [proj4](https://www.npmjs.com/package/proj4) to transform point coordinates from one coordinate system to another.
 
 ### Turf.js
 
@@ -53,6 +53,10 @@ A simple way to do some kind of geometry calculation in your js is to use [Turf.
 ### ArcGIS Online GeometryServer
 
 Another way to do some kind of geometry calculation in your js is to use an [ArcGIS Online GeometryServer](https://citygeo-geocoder-pub.databridge.phila.gov/arcgis/rest/services/Utilities/Geometry/GeometryServer).  A quick explanation of [how we use an ArcGIS Online GeometryServer](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-GeometryServer).
+
+### proj4
+
+A simple explanation of [how we use proj4](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/proj4).
 
 ### Map.vue
 
