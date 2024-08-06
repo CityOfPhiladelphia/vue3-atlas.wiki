@@ -82,17 +82,17 @@ Many of the imagery layers added to the Maplibre GL JS map are stored in [ArcGIS
 
 ### GeoServer Tiled Layers
 
-CityGeo did an experiment with using [GeoServer](https://geoserver.org/) for the Zoning map tiles, and it worked better than using [ArcGIS Online](https://www.arcgis.com/index.html), so some of the other tiled layers may be moved to GeoServer.  A description of the small code change is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/GeoServer).
+CityGeo did an experiment with using [GeoServer](https://geoserver.org/) for the Zoning map tiles, and it worked better than using [ArcGIS Online](https://www.arcgis.com/index.html), so some of the other tiled layers may be moved to GeoServer.  A description of [the small code change is here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/GeoServer).
 
 # Other Panels in the Map
 
 ### Cyclomedia
 
-[Cyclomedia](https://www.cyclomedia.com/us) is the company that provides street view imagery.  An explanation of how we use their api is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Cyclomedia).
+[Cyclomedia](https://www.cyclomedia.com/us) is the company that provides street view imagery.  An explanation of [how we use their api is here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Cyclomedia).
 
 ### Eagleview (formerly Pictometry)
 
-[Eagleview](https://www.eagleview.com/) is the new name (formerly Pictometry) of the company that provides oblique aerial imagery.  An explanation of how we use their api is [here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Eagleview).
+[Eagleview](https://www.eagleview.com/) is the new name (formerly Pictometry) of the company that provides oblique aerial imagery.  An explanation of [how we use their api is here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Eagleview).
 
 # Deployment
 
