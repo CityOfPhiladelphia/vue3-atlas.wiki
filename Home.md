@@ -94,6 +94,10 @@ CityGeo did an experiment with using [GeoServer](https://geoserver.org/) for the
 
 [Eagleview](https://www.eagleview.com/) is the new name (formerly Pictometry) of the company that provides oblique aerial imagery.  An explanation of [how we use their api is here](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Eagleview).
 
+# Testing
+
+[Automated tests](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Automated-Tests) run when a PR is merged into the main branch
+
 # Deployment
 
 The app [deploys](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/deployment) to both atlas.phila.gov and cityatlas.phila.gov.
