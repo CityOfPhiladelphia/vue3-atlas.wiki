@@ -52,15 +52,15 @@ A quick explanation of [how Maplibre styles work](https://github.com/CityOfPhila
 
 ## Geometric Calculations
 
-You can use [Turf.js](https://turfjs.org/) or an [ArcGIS Online GeometryServer](https://citygeo-geocoder-pub.databridge.phila.gov/arcgis/rest/services/Utilities/Geometry/GeometryServer) for basic geometry functions.  You can use the npm package [proj4](https://www.npmjs.com/package/proj4) to transform point coordinates from one coordinate system to another.
+You can use [Turf.js](https://turfjs.org/) or an ArcGIS Online GeometryServer for basic geometry functions.  You can use the npm package [proj4](https://www.npmjs.com/package/proj4) to transform point coordinates from one coordinate system to another.
 
 ### Turf.js
 
 A simple way to do some kind of geometry calculation in your js is to use [Turf.js](https://turfjs.org/).  A quick explanation of [how we use Turf.js](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/Turf.js).
 
-### ArcGIS Online GeometryServer
+<!-- ### ArcGIS Online GeometryServer
 
-Another way to do some kind of geometry calculation in your js is to use an [ArcGIS Online GeometryServer](https://citygeo-geocoder-pub.databridge.phila.gov/arcgis/rest/services/Utilities/Geometry/GeometryServer).  A quick explanation of [how we use an ArcGIS Online GeometryServer](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-GeometryServer).
+Another way to do some kind of geometry calculation in your js is to use an [ArcGIS Online GeometryServer](https://citygeo-geocoder-pub.databridge.phila.gov/arcgis/rest/services/Utilities/Geometry/GeometryServer).  A quick explanation of [how we use an ArcGIS Online GeometryServer](https://github.com/CityOfPhiladelphia/vue3-atlas/wiki/ArcGIS-Online-GeometryServer). -->
 
 ### proj4
 
