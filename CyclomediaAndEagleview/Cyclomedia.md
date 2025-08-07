@@ -6,6 +6,11 @@ Contacts we have with them:
     Jason Sealy - jsealy@cyclomedia.com
     Ben Levine - BLevine@cyclomedia.com
 
+The last version of Cyclomedia that allows us to hide the navbar is 24.5.  It is currently at 25.x, but we are not going to go to any higher version than 24.5 until
+
+1. we are forced to, or
+2. they allow hiding the navbar again in a higher version
+
 A lot of the code we wrote is explained by the [Streetsmart JS API Documentation](https://developer.cyclomedia.com/documentation/street-smart/js-api).
 
 There are 4 main places in the code that setup the Cyclomedia functionality:
