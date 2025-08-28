@@ -2,6 +2,8 @@
 
 Contacts we have with them:
 
+    Joost Kerkhof - JKerkhof@cyclomedia.com
+    Ellie Alonzo-Negron - ealonzonegron@cyclomedia.com
     Monica Balestreri - MBalestreri@cyclomedia.com
     Jason Sealy - jsealy@cyclomedia.com
     Ben Levine - BLevine@cyclomedia.com
